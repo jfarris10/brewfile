@@ -1,3 +1,6 @@
+# For a full new-Mac setup (Homebrew + this Brewfile + non-brew tools like
+# Claude Code), run ./setup.sh instead of `brew bundle` directly.
+
 cask_args appdir: "/Applications"
 tap "homebrew/cask-fonts"
 tap "homebrew/bundle"
@@ -26,12 +29,19 @@ mas "Brother iPrint&Scan", id: 1193539993
 
 
 cask "1Password"
+cask "affinity"
 cask "alfred"
+cask "arc"
+cask "bambu-studio"
+cask "chatgpt"
+cask "claude"
 cask "google-chrome"
 cask "handbrake"
 cask "istat-menus"
 cask "makemkv"
 cask "spotify"
+cask "tailscale-app"
+cask "thebrowsercompany-dia"
 cask "fork"
 cask "visual-studio-code"
 cask "audio-hijack"
